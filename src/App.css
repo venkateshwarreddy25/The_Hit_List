@@ -1,0 +1,142 @@
+/* Container */
+.todo-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #f5f7fa;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Empty message */
+.empty-message {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+  opacity: 0.6;
+}
+
+/* Tasks list */
+.tasks-list {
+  margin-bottom: 25px;
+}
+
+.task-item {
+  list-style: none;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-3px);
+  opacity: 0.95;
+}
+
+/* Task text */
+.task-text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.remove-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.remove-btn:hover {
+  background: #ff4b4b;
+  transform: scale(1.05);
+}
+
+.complete-btn {
+  background: #4caf50;
+  color: #fff;
+}
+
+.complete-btn:hover {
+  background: #45a049;
+  transform: scale(1.05);
+}
+
+.add-btn {
+  background: #1e90ff;
+  color: #fff;
+}
+
+.add-btn:hover {
+  background: #187bcd;
+  transform: scale(1.05);
+}
+
+/* Input field */
+.input-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.task-input:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 6px rgba(30,144,255,0.3);
+}
+
+/* Completed section */
+.completed-section {
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.completed-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e0f7fa;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  opacity: 0;
+  animation: fadeIn 0.5s forwards;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade {
+  opacity: 0;
+  animation: fadeIn 0.4s forwards;
+}
